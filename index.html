@@ -11,6 +11,10 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1D32'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23C5A059' text-anchor='middle'%3ESY%3C/text%3E%3C/svg%3E">
 <style>
+@font-face{
+  font-family:"Plus Jakarta Sans";font-style:normal;font-weight:200 800;font-display:swap;
+  src:url(assets/fonts/plus-jakarta-sans.woff2) format("woff2");
+}
 :root{
   --ivory:#FAF8F4;
   --paper:#FFFFFF;
@@ -18,6 +22,7 @@
   --navy-2:#182B49;
   --gold:#C5A059;
   --gold-soft:#E7D5AE;
+  --gold-ink:#8E6C2C;
   --ink:#1B2434;
   --muted:#6C7280;
   --line:#E8E2D6;
@@ -62,6 +67,7 @@ a{color:inherit;text-decoration:none}
   color:#F4EFE4;border-radius:22px;padding:26px 22px 22px;
   box-shadow:0 18px 40px rgba(15,29,50,.28);
   border:1px solid rgba(197,160,89,.38);
+  font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
 .korva::before{
   content:"";position:absolute;inset:8px;border:1px solid rgba(197,160,89,.28);
@@ -72,20 +78,21 @@ a{color:inherit;text-decoration:none}
   background:radial-gradient(circle,rgba(197,160,89,.22) 0%,rgba(197,160,89,0) 70%);pointer-events:none;
 }
 .korva-badge{
-  display:inline-block;font-size:10.5px;letter-spacing:.22em;color:var(--gold);
-  border:1px solid rgba(197,160,89,.55);border-radius:999px;padding:4px 12px;margin-bottom:14px;
+  display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:var(--gold);
+  border:1px solid rgba(197,160,89,.55);border-radius:999px;padding:5px 13px;margin-bottom:15px;
   background:rgba(197,160,89,.08);
 }
 .korva h2{
-  margin:0;font-family:Georgia,"Times New Roman",serif;font-weight:600;
-  font-size:34px;letter-spacing:.14em;color:var(--gold-soft);line-height:1.1;
+  margin:0;font-family:Georgia,"Times New Roman",serif;font-weight:700;
+  font-size:34px;letter-spacing:.14em;color:var(--gold-soft);line-height:1.08;
 }
-.korva-lead{margin:8px 0 6px;font-family:Georgia,"Nanum Myeongjo",serif;font-size:16px;color:#FFF8E8;letter-spacing:.01em}
-.korva-desc{margin:0 0 18px;font-size:13.5px;color:rgba(244,239,228,.78);line-height:1.65}
+.korva-lead{margin:10px 0 9px;font-family:inherit;font-weight:700;font-size:16.5px;color:#FFF8E8;letter-spacing:-.005em;line-height:1.3}
+.korva-desc{margin:0 0 20px;font-weight:500;font-size:13px;color:rgba(244,239,228,.82);line-height:1.65;letter-spacing:.002em}
 .korva-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.korva .btn{font-family:inherit;font-weight:700;font-size:13.5px;letter-spacing:.01em}
 .korva-mail{
   display:flex;align-items:center;justify-content:center;gap:6px;margin-top:11px;
-  padding:10px 12px;border-radius:12px;font-size:13.5px;letter-spacing:.02em;
+  padding:10px 12px;border-radius:12px;font-size:13px;font-weight:600;letter-spacing:.01em;
   color:var(--gold-soft);background:rgba(197,160,89,.10);border:1px dashed rgba(197,160,89,.42);
   word-break:break-all;
 }
@@ -227,6 +234,34 @@ a{color:inherit;text-decoration:none}
 .svc small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.45}
 .svc .sgo{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#F5EFE2;color:var(--navy);font-size:12px}
 
+/* ---------- Coming Soon ---------- */
+.soon{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:10px}
+.soon li{
+  background:linear-gradient(150deg,#FFFFFF 0%,#FBF6EC 100%);
+  border:1.5px dashed #D9C79E;border-radius:16px;padding:14px 16px 15px;
+  box-shadow:0 4px 14px rgba(15,29,50,.035);
+}
+.sgenre{
+  display:inline-block;margin-bottom:8px;
+  font-size:11px;font-weight:700;color:var(--gold-ink);background:#F8F1E2;
+  border-radius:999px;padding:3px 10px;letter-spacing:.01em;line-height:1.4;
+}
+.sfoot{display:flex;justify-content:flex-end;margin-top:10px}
+.sstate{
+  font-size:10.5px;font-weight:600;color:#5B6B82;letter-spacing:.03em;
+  background:#F3F6FA;border:1px solid #DCE3EC;border-radius:999px;padding:3px 10px;
+  white-space:nowrap;line-height:1.4;
+}
+.soon h4{
+  margin:0;font-family:Georgia,"Noto Serif KR",serif;font-size:17.5px;font-weight:600;
+  color:var(--navy);line-height:1.3;letter-spacing:.01em;
+}
+.soon .sen{
+  margin:2px 0 7px;font-family:Georgia,"Times New Roman",serif;font-style:italic;
+  font-size:12.5px;color:#A07C38;letter-spacing:.02em;
+}
+.soon .sdesc{margin:0;font-size:13px;color:#4A5364;line-height:1.55}
+
 /* ---------- Footer ---------- */
 footer{
   margin-top:40px;padding-top:18px;border-top:1px solid var(--line);
@@ -259,13 +294,16 @@ footer{
   .avatar{width:104px;height:104px}
   .hero h1{font-size:30px}
   .korva{padding:34px 32px 28px}
-  .korva h2{font-size:40px}
+  .korva h2{font-size:42px}
+  .korva-lead{font-size:18px}
+  .korva-desc{font-size:14px;max-width:560px}
   .place-body{padding:20px 22px 22px}
   .channels{grid-template-columns:repeat(4,1fr)}
   .channels .btn.primary{grid-column:1/-1}
   .channels.four .chip{grid-column:span 1}
   .channels.two{grid-template-columns:1fr 1fr}
   .books{grid-template-columns:1fr 1fr}
+  .soon{grid-template-columns:1fr 1fr}
   .gallery{gap:10px}
   .peek .plabel{font-size:11.5px;padding:22px 10px 9px}
   .author-actions{grid-template-columns:1fr 1fr 1fr 1fr}
@@ -293,11 +331,11 @@ footer{
     <section class="korva" aria-labelledby="korva-title">
       <span class="korva-badge">GLOBAL B2B SOURCING</span>
       <h2 id="korva-title">KORVA</h2>
-      <p class="korva-lead">한국과 세계를 잇는 수출입 소싱 데스크</p>
-      <p class="korva-desc">K-뷰티·스킨케어, K-푸드·음료, 포장·소재, 뷰티·의료기기, 라이프스타일·산업재까지. 해외 바이어와 검증된 한국 제조사를 직접 연결합니다. 한국 수출과 해외 공급사의 한국 진출(수입 소싱) 모두 문의하세요.</p>
+      <p class="korva-lead">Direct Korea–World Sourcing Desk</p>
+      <p class="korva-desc">K-Beauty, K-Food, packaging, medical &amp; beauty devices, and industrial goods. Connecting global buyers directly with verified Korean manufacturers.</p>
       <div class="korva-actions">
         <a class="btn gold" href="https://korvaglobal.com/" target="_blank" rel="noopener">English Site <span class="arw">↗</span></a>
-        <a class="btn ghost-light" href="https://korvaglobal.com/ko/" target="_blank" rel="noopener">한국어 사이트 <span class="arw">↗</span></a>
+        <a class="btn ghost-light" href="https://korvaglobal.com/ko/" target="_blank" rel="noopener">Korean Site <span class="arw">↗</span></a>
       </div>
       <a class="korva-mail" href="mailto:korva.trade@outlook.com">✉&nbsp; korva.trade@outlook.com</a>
     </section>
@@ -521,6 +559,39 @@ footer{
           <a class="rgo" href="https://kmong.com/gig/945760" target="_blank" rel="noopener">크몽 <span class="arw">↗</span></a>
         </li>
       </ul>
+
+      <h3 class="sub">출간 예정 · 투고 소설 <small>COMING SOON</small></h3>
+      <p class="hint">출판사 검토 중이에요. 출간되면 이곳에 링크가 열려요.</p>
+      <ul class="soon">
+        <li>
+          <span class="sgenre">힐링 판타지 장편</span>
+          <h4>자정의 윌로비 상점</h4>
+          <p class="sen">Midnight at Willoughbys</p>
+          <p class="sdesc">자정부터 새벽 세 시까지만 열리는 마법 상점, 스물여섯 야간 직원 노라의 이야기</p>
+          <div class="sfoot"><span class="sstate">투고 중 · Coming Soon</span></div>
+        </li>
+        <li>
+          <span class="sgenre">힐링 판타지 · 가족 서사 장편</span>
+          <h4>하늘 위 별빛서점</h4>
+          <p class="sen">The Starlight Bookshop</p>
+          <p class="sdesc">하늘 위 별빛서점에서 마흔아홉 밤 동안 별똥별을 내려보내는 할머니의 이야기</p>
+          <div class="sfoot"><span class="sstate">투고 중 · Coming Soon</span></div>
+        </li>
+        <li>
+          <span class="sgenre">로맨스 스릴러 · 방송국 미스터리 장편</span>
+          <h4>밤 12시 하우스</h4>
+          <p class="sen">Midnight House</p>
+          <p class="sdesc">연애 리얼리티 시즌 2 촬영지 여월도, 사라진 원본 녹음을 쫓는 편집자의 12일</p>
+          <div class="sfoot"><span class="sstate">투고 중 · Coming Soon</span></div>
+        </li>
+        <li>
+          <span class="sgenre">사계절 창작동화</span>
+          <h4>나뭇잎 나라</h4>
+          <p class="sen">Leaf Country</p>
+          <p class="sdesc">참나무 마을에 이사 온 아기 토끼 솜이와 숲속 친구들의 따뜻한 사계절 이야기</p>
+          <div class="sfoot"><span class="sstate">투고 중 · Coming Soon</span></div>
+        </li>
+      </ul>
     </section>
 
     <!-- ④ 서비스 & 프로젝트 -->
@@ -533,6 +604,14 @@ footer{
       <ul class="svc">
         <li><a href="https://kmong.com/gig/930861" target="_blank" rel="noopener">
           <div class="stxt"><b>스마트플레이스 · 예약 · 리뷰 정비 대행</b><small>크몽 · 39,000원부터</small></div>
+          <span class="sgo">↗</span>
+        </a></li>
+        <li><a href="https://kmong.com/gig/901808" target="_blank" rel="noopener">
+          <div class="stxt"><b>숙소 OTA 4곳 세팅 대행 / 사진 요금표 소개글</b><small>크몽 · 200,000원</small></div>
+          <span class="sgo">↗</span>
+        </a></li>
+        <li><a href="https://kmong.com/gig/901832" target="_blank" rel="noopener">
+          <div class="stxt"><b>파티룸 온라인 세팅 대행 / 요금표 응대문구 사진</b><small>크몽 · 150,000원</small></div>
           <span class="sgo">↗</span>
         </a></li>
         <li><a href="https://webridge-global.netlify.app" target="_blank" rel="noopener">
