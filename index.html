@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>유수인 · Suin Yu — Links</title>
+<meta name="description" content="유수인(Suin Yu)의 공식 링크 — KORVA 글로벌 소싱, 애니메하우스 · 파크오브파티룸, 책과 속지 미리보기, 프로젝트.">
+<meta name="theme-color" content="#FAF8F4">
+<meta property="og:title" content="유수인 · Suin Yu — Links">
+<meta property="og:description" content="KORVA · 공간 · 책 · 프로젝트를 한 곳에서.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1D32'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23C5A059' text-anchor='middle'%3ESY%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ivory:#FAF8F4;
+  --paper:#FFFFFF;
+  --navy:#0F1D32;
+  --navy-2:#182B49;
+  --gold:#C5A059;
+  --gold-soft:#E7D5AE;
+  --ink:#1B2434;
+  --muted:#6C7280;
+  --line:#E8E2D6;
+  --shadow:0 8px 28px rgba(15,29,50,.07);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--ivory);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  font-size:15px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px 48px}
+
+/* ---------- Hero ---------- */
+.hero{padding:38px 0 22px;text-align:center}
+.avatar{
+  width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto;
+  border:3px solid var(--paper);
+  box-shadow:0 0 0 1.5px var(--gold),0 10px 24px rgba(15,29,50,.14);
+}
+.hero h1{
+  margin:14px 0 2px;font-family:Georgia,"Times New Roman","Nanum Myeongjo",serif;
+  font-size:26px;font-weight:600;letter-spacing:.02em;color:var(--navy);
+  display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;
+}
+.hero h1 .latin{font-size:16px;font-weight:400;color:var(--gold);letter-spacing:.08em}
+.tagline{margin:4px 0 0;color:var(--muted);font-size:13px;letter-spacing:.06em}
+
+/* ---------- KORVA ---------- */
+.korva{
+  position:relative;overflow:hidden;
+  background:linear-gradient(155deg,#0F1D32 0%,#132844 55%,#0E1A2E 100%);
+  color:#F4EFE4;border-radius:22px;padding:26px 22px 22px;
+  box-shadow:0 18px 40px rgba(15,29,50,.28);
+  border:1px solid rgba(197,160,89,.38);
+}
+.korva::before{
+  content:"";position:absolute;inset:8px;border:1px solid rgba(197,160,89,.28);
+  border-radius:16px;pointer-events:none;
+}
+.korva::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(197,160,89,.22) 0%,rgba(197,160,89,0) 70%);pointer-events:none;
+}
+.korva-badge{
+  display:inline-block;font-size:10.5px;letter-spacing:.22em;color:var(--gold);
+  border:1px solid rgba(197,160,89,.55);border-radius:999px;padding:4px 12px;margin-bottom:14px;
+  background:rgba(197,160,89,.08);
+}
+.korva h2{
+  margin:0;font-family:Georgia,"Times New Roman",serif;font-weight:600;
+  font-size:34px;letter-spacing:.14em;color:var(--gold-soft);line-height:1.1;
+}
+.korva-lead{margin:8px 0 6px;font-family:Georgia,"Nanum Myeongjo",serif;font-size:16px;color:#FFF8E8;letter-spacing:.01em}
+.korva-desc{margin:0 0 18px;font-size:13.5px;color:rgba(244,239,228,.78);line-height:1.65}
+.korva-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.korva-mail{
+  display:flex;align-items:center;justify-content:center;gap:6px;margin-top:11px;
+  padding:10px 12px;border-radius:12px;font-size:13.5px;letter-spacing:.02em;
+  color:var(--gold-soft);background:rgba(197,160,89,.10);border:1px dashed rgba(197,160,89,.42);
+  word-break:break-all;
+}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;
+  padding:10px 14px;border-radius:13px;font-weight:600;font-size:14px;letter-spacing:.01em;
+  transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
+  cursor:pointer;text-align:center;
+}
+.btn:active{transform:scale(.98)}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.gold:hover{background:#D4B370}
+.btn.ghost-light{color:#F4EFE4;border:1px solid rgba(244,239,228,.4);background:rgba(255,255,255,.04)}
+.btn.ghost-light:hover{background:rgba(255,255,255,.1)}
+.btn.primary{background:var(--navy);color:#FFF8E8;box-shadow:0 6px 16px rgba(15,29,50,.18)}
+.btn.primary:hover{background:var(--navy-2)}
+.chip{
+  display:flex;align-items:center;justify-content:center;gap:5px;min-height:42px;
+  padding:8px 10px;border-radius:12px;font-size:13.5px;font-weight:500;
+  color:var(--navy);background:var(--paper);border:1px solid var(--line);
+  transition:border-color .15s ease,background .15s ease;
+}
+.chip:hover{border-color:var(--gold);background:#FFFDF8}
+.arw{font-size:11px;opacity:.65;line-height:1}
+
+/* ---------- Sections ---------- */
+.section{margin-top:38px}
+.sec-head{display:flex;align-items:baseline;gap:10px;margin:0 2px 14px}
+.sec-num{font-family:Georgia,serif;font-size:12px;color:var(--gold);letter-spacing:.14em}
+.sec-head h2{
+  margin:0;font-family:Georgia,"Nanum Myeongjo",serif;font-size:22px;font-weight:600;
+  color:var(--navy);letter-spacing:.02em;
+}
+.sec-en{margin-left:auto;font-size:10.5px;letter-spacing:.2em;color:#A89B84}
+
+/* ---------- Places ---------- */
+.place{
+  background:var(--paper);border-radius:20px;overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:16px;
+}
+.place .ph{position:relative;aspect-ratio:4/3;background:#E9E2D4}
+.place .ph img{width:100%;height:100%;object-fit:cover}
+.place-body{padding:16px 16px 18px}
+.place-title{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0}
+.place-title h3{margin:0;font-family:Georgia,"Nanum Myeongjo",serif;font-size:20px;font-weight:600;color:var(--navy)}
+.place-title .latin{font-size:12px;color:var(--gold);letter-spacing:.06em}
+.place-sub{margin:2px 0 0;font-size:13.5px;color:#3F4A5C}
+.place-meta{
+  margin:10px 0 14px;display:inline-block;font-size:12.5px;color:#4A5364;
+  background:#F7F3EA;border-radius:9px;padding:7px 11px;line-height:1.5;
+}
+.channels{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.channels .btn.primary{grid-column:1/-1}
+
+/* ---------- Books ---------- */
+.author-box{
+  background:linear-gradient(150deg,#FFFFFF 0%,#FBF7EE 100%);
+  border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow);
+}
+.author-name{font-family:Georgia,"Nanum Myeongjo",serif;font-size:17px;color:var(--navy);margin:0 0 2px}
+.author-name span{color:var(--gold);font-size:13px;letter-spacing:.06em;margin-left:6px}
+.author-box p{margin:0 0 12px;font-size:13px;color:var(--muted)}
+.author-actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.author-actions .btn.primary{grid-column:1/-1}
+
+.sub{
+  display:flex;align-items:center;gap:8px;margin:26px 2px 10px;
+  font-size:15px;font-weight:700;color:var(--navy);letter-spacing:.01em;
+}
+.sub::before{content:"";width:3px;height:15px;border-radius:2px;background:var(--gold);display:inline-block}
+.sub small{font-weight:500;color:#9A8F7A;font-size:11px;letter-spacing:.08em;margin-left:2px}
+.hint{margin:-4px 2px 10px;font-size:12px;color:var(--muted)}
+
+.books{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:11px}
+.book{
+  display:grid;grid-template-columns:88px 1fr;gap:13px;align-items:start;
+  background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:11px;
+  box-shadow:0 4px 14px rgba(15,29,50,.045);
+}
+.book .bcover{
+  width:88px;border-radius:7px;overflow:hidden;background:#EFE9DC;
+  box-shadow:0 4px 12px rgba(15,29,50,.16);
+}
+.book .bcover img{width:100%;height:auto}
+.binfo{min-width:0}
+.series{display:inline-block;font-size:11px;color:var(--gold);letter-spacing:.05em;font-weight:600;margin-bottom:1px}
+.book h4{
+  margin:0 0 4px;font-family:Georgia,"Noto Serif KR",serif;font-weight:600;
+  font-size:14.5px;line-height:1.35;color:var(--navy);
+}
+.bmeta{margin:0 0 7px;font-size:12.5px;color:var(--muted)}
+.blinks{display:flex;flex-wrap:wrap;gap:6px}
+.blink{
+  display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;
+  color:var(--navy);background:#F5EFE2;border:1px solid #E8DEC9;border-radius:999px;
+  padding:5px 11px;line-height:1.3;
+}
+.blink:hover{background:var(--navy);color:#FFF8E8;border-color:var(--navy)}
+.blink .arw{opacity:.6}
+
+/* ---------- Gallery ---------- */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.peek{
+  position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);
+  border-radius:13px;overflow:hidden;background:#EDE7DA;cursor:zoom-in;
+  aspect-ratio:3/4;
+}
+.peek img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.peek:hover img{transform:scale(1.04)}
+.peek .plabel{
+  position:absolute;left:0;right:0;bottom:0;padding:18px 7px 6px;
+  font-size:10.5px;font-weight:600;color:#FFF8E8;text-align:left;line-height:1.3;
+  background:linear-gradient(to top,rgba(15,29,50,.82),rgba(15,29,50,0));
+}
+
+/* ---------- Rows (Bookk / Kmong) ---------- */
+.rows{list-style:none;margin:0;padding:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.rows li{display:flex;align-items:center;gap:10px;padding:12px 14px;border-top:1px solid var(--line)}
+.rows li:first-child{border-top:0}
+.rows .rtxt{min-width:0;flex:1}
+.rows b{display:block;font-size:13.8px;font-weight:600;color:var(--ink);line-height:1.4}
+.rows span.rsub{display:block;font-size:12px;color:var(--muted);margin-top:1px}
+.rows a.rgo{
+  flex:none;font-size:12px;font-weight:600;color:var(--navy);background:#F5EFE2;
+  border:1px solid #E8DEC9;border-radius:999px;padding:6px 10px;white-space:nowrap;
+}
+.rows a.rgo:hover{background:var(--navy);color:#FFF8E8}
+
+/* ---------- Services ---------- */
+.svc{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.svc a{
+  display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);
+  border-radius:16px;padding:14px 15px;box-shadow:0 4px 14px rgba(15,29,50,.045);
+  transition:border-color .15s ease,transform .15s ease;
+}
+.svc a:hover{border-color:var(--gold);transform:translateY(-1px)}
+.svc .stxt{flex:1;min-width:0}
+.svc b{display:block;font-size:14.5px;color:var(--navy);font-weight:650}
+.svc small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.45}
+.svc .sgo{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#F5EFE2;color:var(--navy);font-size:12px}
+
+/* ---------- Footer ---------- */
+footer{
+  margin-top:40px;padding-top:18px;border-top:1px solid var(--line);
+  text-align:center;font-size:11.5px;color:#9A9384;letter-spacing:.06em;
+}
+
+/* ---------- Lightbox ---------- */
+.lb{
+  position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;
+  background:rgba(9,16,28,.97);padding:18px 18px 76px;
+}
+.lb.open{display:flex}
+.lb figure{margin:0;max-width:min(92vw,760px);max-height:100%;display:flex;flex-direction:column;align-items:center}
+.lb img{max-width:100%;max-height:78vh;object-fit:contain;border-radius:8px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.lb figcaption{margin-top:12px;color:#EFE7D6;font-size:13px;text-align:center;letter-spacing:.02em}
+.lb-btn{
+  position:absolute;border:0;background:rgba(255,255,255,.12);color:#FFF8E8;cursor:pointer;
+  width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:20px;line-height:1;
+}
+.lb-btn:hover{background:rgba(255,255,255,.24)}
+.lb-close{top:16px;right:16px}
+.lb-prev{left:calc(50% - 64px);bottom:22px}
+.lb-next{left:calc(50% + 22px);bottom:22px}
+.lb-count{position:absolute;top:24px;left:50%;transform:translateX(-50%);color:rgba(255,248,232,.65);font-size:12px;letter-spacing:.1em}
+
+@media (min-width:640px){
+  .wrap{padding:0 28px 60px}
+  .hero{padding:54px 0 28px}
+  .avatar{width:104px;height:104px}
+  .hero h1{font-size:30px}
+  .korva{padding:34px 32px 28px}
+  .korva h2{font-size:40px}
+  .place-body{padding:20px 22px 22px}
+  .channels{grid-template-columns:repeat(4,1fr)}
+  .channels .btn.primary{grid-column:1/-1}
+  .channels.four .chip{grid-column:span 1}
+  .books{grid-template-columns:1fr 1fr}
+  .gallery{gap:10px}
+  .peek .plabel{font-size:11.5px;padding:22px 10px 9px}
+  .author-actions{grid-template-columns:1fr 1fr 1fr 1fr}
+  .author-actions .btn.primary{grid-column:span 4}
+}
+@media (max-width:360px){
+  .book{grid-template-columns:74px 1fr;gap:10px}
+  .book .bcover{width:74px}
+  .korva-actions{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <img class="avatar" src="assets/profile.jpg" alt="유수인 프로필 사진" width="480" height="480">
+    <h1>유수인 <span class="latin">Suin Yu</span></h1>
+    <p class="tagline">GLOBAL SOURCING · STAY · BOOKS</p>
+  </header>
+
+  <main>
+
+    <!-- ① KORVA -->
+    <section class="korva" aria-labelledby="korva-title">
+      <span class="korva-badge">GLOBAL B2B SOURCING</span>
+      <h2 id="korva-title">KORVA</h2>
+      <p class="korva-lead">한국과 세계를 잇는 수출입 소싱 데스크</p>
+      <p class="korva-desc">K-뷰티·스킨케어, K-푸드·음료, 포장·소재, 뷰티·의료기기, 라이프스타일·산업재까지. 해외 바이어와 검증된 한국 제조사를 직접 연결합니다. 한국 수출과 해외 공급사의 한국 진출(수입 소싱) 모두 문의하세요.</p>
+      <div class="korva-actions">
+        <a class="btn gold" href="https://korvaglobal.com/" target="_blank" rel="noopener">English Site <span class="arw">↗</span></a>
+        <a class="btn ghost-light" href="https://korvaglobal.com/ko/" target="_blank" rel="noopener">한국어 사이트 <span class="arw">↗</span></a>
+      </div>
+      <a class="korva-mail" href="mailto:korva.trade@outlook.com">✉&nbsp; korva.trade@outlook.com</a>
+    </section>
+
+    <!-- ② 공간 -->
+    <section class="section" aria-labelledby="space-title">
+      <div class="sec-head">
+        <span class="sec-num">01</span>
+        <h2 id="space-title">공간</h2>
+        <span class="sec-en">STAY &amp; SPACE</span>
+      </div>
+
+      <article class="place">
+        <div class="ph"><img src="assets/anime.jpg" alt="애니메하우스 침실과 별빛 커튼" width="1100" height="825" loading="lazy"></div>
+        <div class="place-body">
+          <div class="place-title"><h3>애니메하우스</h3><span class="latin">Anime House</span></div>
+          <p class="place-sub">대전 만년동 · 독채 스테이</p>
+          <p class="place-meta">침실 1(퀸 1) + 만화방 1 + 볼풀공장 1 + 화장실 1</p>
+          <div class="channels">
+            <a class="btn primary" href="https://www.yeogi.com/domestic-accommodations/82137" target="_blank" rel="noopener">여기어때 <span class="arw">↗</span></a>
+            <a class="chip" href="https://nol.yanolja.com/stay/domestic/10060450" target="_blank" rel="noopener">야놀자 <span class="arw">↗</span></a>
+            <a class="chip" href="https://www.airbnb.co.kr/rooms/1251474450484261592" target="_blank" rel="noopener">에어비앤비 <span class="arw">↗</span></a>
+            <a class="chip" href="https://www.booking.com/hotel/kr/anime-house.ko.html" target="_blank" rel="noopener">부킹닷컴 <span class="arw">↗</span></a>
+            <a class="chip" href="https://www.agoda.com/ko-kr/anime-house/hotel/daejeon-kr.html" target="_blank" rel="noopener">아고다 <span class="arw">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="place">
+        <div class="ph"><img src="assets/park.jpg" alt="파크오브파티룸 인디언 텐트와 캠핑 의자" width="900" height="675" loading="lazy"></div>
+        <div class="place-body">
+          <div class="place-title"><h3>파크오브파티룸</h3><span class="latin">Park of Party Room</span></div>
+          <p class="place-sub">대전 둔산동 · 30평 프라이빗 공간대여</p>
+          <p class="place-meta">화기·취사 금지 · 침구·샤워 미제공</p>
+          <div class="channels">
+            <a class="btn primary" href="https://m.place.naver.com/place/1055528272" target="_blank" rel="noopener">네이버 플레이스 <span class="arw">↗</span></a>
+            <a class="chip" href="https://m.booking.naver.com/booking/12/bizes/1374127" target="_blank" rel="noopener">네이버 예약 <span class="arw">↗</span></a>
+            <a class="chip" href="https://www.spacecloud.kr/space/69649" target="_blank" rel="noopener">스페이스클라우드 <span class="arw">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ③ 책 -->
+    <section class="section" aria-labelledby="book-title">
+      <div class="sec-head">
+        <span class="sec-num">02</span>
+        <h2 id="book-title">책</h2>
+        <span class="sec-en">BOOKS</span>
+      </div>
+
+      <div class="author-box">
+        <p class="author-name">Suin Yu <span>유수인</span></p>
+        <p>컬러링북 · 그림책 · 플래너 · 전자책</p>
+        <div class="author-actions">
+          <a class="btn primary" href="https://www.amazon.com/author/suinyu" target="_blank" rel="noopener">Amazon 작가 페이지 <span class="arw">↗</span></a>
+          <a class="chip" href="https://www.goodreads.com/suinyu" target="_blank" rel="noopener">Goodreads <span class="arw">↗</span></a>
+          <a class="chip" href="https://www.pinterest.com/suinyubooks/" target="_blank" rel="noopener">Pinterest <span class="arw">↗</span></a>
+          <a class="chip" href="https://bsky.app/profile/suinyubooks.bsky.social" target="_blank" rel="noopener">Bluesky <span class="arw">↗</span></a>
+        </div>
+      </div>
+
+      <h3 class="sub">Amazon KDP <small>ENGLISH · 8 TITLES</small></h3>
+      <ul class="books">
+        <li class="book">
+          <div class="bcover"><img src="assets/book1.jpg" alt="Bold and Easy Large Print Coloring Book 표지" width="560" height="725" loading="lazy"></div>
+          <div class="binfo">
+            <span class="series">서고 1호 · 꽃 컬러링북</span>
+            <h4>Bold and Easy Large Print Coloring Book for Seniors with Dementia and Low Vision</h4>
+            <p class="bmeta">Paperback · 108쪽 · $7.99</p>
+            <div class="blinks"><a class="blink" href="https://www.amazon.com/dp/B0HW7FPV88" target="_blank" rel="noopener">Amazon <span class="arw">↗</span></a></div>
+          </div>
+        </li>
+        <li class="book">
+          <div class="bcover"><img src="assets/book3.jpg" alt="Bold and Easy Large Print Dog Coloring Book 표지" width="560" height="725" loading="lazy"></div>
+          <div class="binfo">
+            <span class="series">서고 3호 · 강아지 컬러링북</span>
+            <h4>Bold and Easy Large Print Dog Coloring Book for Seniors and Beginners</h4>
+            <p class="bmeta">Paperback · 108쪽 · $9.99</p>
+            <div class="blinks"><a class="blink" href="https://www.amazon.com/dp/B0HWD4L1DX" target="_blank" rel="noopener">Amazon <span class="arw">↗</span></a></div>
+          </div>
+        </li>
+        <li class="book">
+          <div class="bcover"><img src="assets/book4.jpg" alt="Enchanted Realms 표지" width="507" height="760" loading="lazy"></div>
+          <div class="binfo">
+            <span class="series">서고 4호 · 판타지 컬러링북</span>
+            <h4>Enchanted Realms: A Fantasy Coloring Book for Adults</h4>
+            <p class="bmeta">Paperback · 98쪽 · $11.99</p>
+            <div class="blinks"><a class="blink" href="https://www.amazon.com/dp/B0HXYCKG9F" target="_blank" rel="noopener">Amazon <span class="arw">↗</span></a></div>
+          </div>
+        </li>
+        <li class="book">
+          <div class="bcover"><img src="assets/book5.jpg" alt="ADHD Daily Planner for Adults 표지" width="560" height="725" loading="lazy"></div>
+          <div class="binfo">
+            <span class="series">서고 5호 · 100일 플래너</span>
+            <h4>ADHD Daily Planner for Adults</h4>
+            <p class="bmeta">Paperback · 120쪽 · $10.99</p>
+            <div class="blinks"><a class="blink" href="https://www.amazon.com/dp/B0HXZ81MJ8" target="_blank" rel="noopener">Amazon <span class="arw">↗</span></a></div>
+          </div>
+        </li>
+        <li class="book">
+          <div class="bcover"><img src="assets/book6.jpg" alt="Hollowspire Academy 표지" width="560" height="725" loading="lazy"></div>
+          <div class="binfo">
+            <span class="series">서고 6호 · 마법학교 컬러링북</span>
+            <h4>Hollowspire Academy: A Magical School Coloring Book for Adults</h4>
+            <p class="bmeta">Paperback · 98쪽 · $11.99</p>
+            <div class="blinks"><a class="blink" href="https://www.amazon.com/dp/B0HXLRXRT1" target="_blank" rel="noopener">Amazon <span class="arw">↗</span></a></div>
+          </div>
+        </li>
+        <li class="book">
+          <div class="bcover"><img src="assets/mira1.jpg" alt="Mira and the Jar of Starlight 표지" width="560" height="560" loading="lazy"></div>
+          <div class="binfo">
+            <span class="series">미라 시리즈 1권 · 영어 그림책</span>
+            <h4>Mira and the Jar of Starlight</h4>
+            <p class="bmeta">Paperback · 28쪽 · $12.99<br>Kindle · $2.99</p>
+            <div class="blinks">
+              <a class="blink" href="https://www.amazon.com/dp/B0HVJRT8QL" target="_blank" rel="noopener">Paperback <span class="arw">↗</span></a>
+              <a class="blink" href="https://www.amazon.com/dp/B0HVBF5Z95" target="_blank" rel="noopener">Kindle <span class="arw">↗</span></a>
+            </div>
+          </div>
+        </li>
+        <li class="book">
+          <div class="bcover"><img src="assets/mira2.jpg" alt="Mira and the Clockwork Moon 표지" width="560" height="560" loading="lazy"></div>
+          <div class="binfo">
+            <span class="series">미라 시리즈 2권 · 영어 그림책</span>
+            <h4>Mira and the Clockwork Moon</h4>
+            <p class="bmeta">Paperback · 32쪽 · $12.99<br>Kindle · $2.99</p>
+            <div class="blinks">
+              <a class="blink" href="https://www.amazon.com/dp/B0HVWWJ1JH" target="_blank" rel="noopener">Paperback <span class="arw">↗</span></a>
+              <a class="blink" href="https://www.amazon.com/dp/B0HVXQMKPY" target="_blank" rel="noopener">Kindle <span class="arw">↗</span></a>
+            </div>
+          </div>
+        </li>
+        <li class="book">
+          <div class="bcover"><img src="assets/mira3.jpg" alt="Mira and the Lantern Boats 표지" width="475" height="760" loading="lazy"></div>
+          <div class="binfo">
+            <span class="series">미라 시리즈 3권 · 영어 그림책</span>
+            <h4>Mira and the Lantern Boats</h4>
+            <p class="bmeta">Paperback · 32쪽 · $12.99<br>Kindle · $2.99</p>
+            <div class="blinks">
+              <a class="blink" href="https://www.amazon.com/dp/B0HXLSZW5Z" target="_blank" rel="noopener">Paperback <span class="arw">↗</span></a>
+              <a class="blink" href="https://www.amazon.com/dp/B0HXLR7DVW" target="_blank" rel="noopener">Kindle <span class="arw">↗</span></a>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <h3 class="sub">속지 미리보기 <small>INSIDE LOOK</small></h3>
+      <p class="hint">이미지를 누르면 크게 볼 수 있어요.</p>
+      <div class="gallery" id="gallery">
+        <button class="peek" type="button" data-cap="1호 꽃 컬러링북 — 실제 속지">
+          <img src="assets/peek1.jpg" alt="1호 꽃 컬러링북 속지: 장미 그림" width="696" height="900" loading="lazy">
+          <span class="plabel">꽃 컬러링북</span>
+        </button>
+        <button class="peek" type="button" data-cap="3호 강아지 컬러링북 — 실제 속지">
+          <img src="assets/peek2.jpg" alt="3호 강아지 컬러링북 속지: 공을 든 강아지 그림" width="600" height="900" loading="lazy">
+          <span class="plabel">강아지 컬러링북</span>
+        </button>
+        <button class="peek" type="button" data-cap="4호 Enchanted Realms — 실제 속지">
+          <img src="assets/peek3.jpg" alt="Enchanted Realms 속지: 구름 위 성 그림" width="600" height="900" loading="lazy">
+          <span class="plabel">Enchanted Realms</span>
+        </button>
+        <button class="peek" type="button" data-cap="6호 Hollowspire Academy — 실제 속지">
+          <img src="assets/peek4.jpg" alt="Hollowspire Academy 속지: 마법학교 대강당 그림" width="599" height="900" loading="lazy">
+          <span class="plabel">Hollowspire Academy</span>
+        </button>
+        <button class="peek" type="button" data-cap="미라 1권 Mira and the Jar of Starlight — 실제 속지">
+          <img src="assets/peek5.jpg" alt="미라 1권 속지: 별빛 유리병 옆에서 책 읽는 미라" width="887" height="900" loading="lazy">
+          <span class="plabel">미라 1권</span>
+        </button>
+        <button class="peek" type="button" data-cap="미라 3권 Mira and the Lantern Boats — 실제 속지">
+          <img src="assets/peek6.jpg" alt="미라 3권 속지: 등불 배를 탄 미라와 여우" width="887" height="900" loading="lazy">
+          <span class="plabel">미라 3권</span>
+        </button>
+      </div>
+
+      <h3 class="sub">미라 시리즈 · 부크크 <small>KOREAN EDITION</small></h3>
+      <ul class="rows">
+        <li>
+          <div class="rtxt"><b>미라와 별빛 유리병</b><span class="rsub">미라 1권 · 영어 공부 에디션 · 52쪽 · 16,800원</span></div>
+          <a class="rgo" href="https://bookk.co.kr/bookStore/6b2274ff470b1089ffc510b6" target="_blank" rel="noopener">부크크 <span class="arw">↗</span></a>
+        </li>
+        <li>
+          <div class="rtxt"><b>미라와 시계 달</b><span class="rsub">미라 2권 · 영어 공부 에디션 · 52쪽 · 16,800원</span></div>
+          <a class="rgo" href="https://bookk.co.kr/bookStore/6b24c265001bb08ef762808f" target="_blank" rel="noopener">부크크 <span class="arw">↗</span></a>
+        </li>
+        <li>
+          <div class="rtxt"><b>미라와 등불 배</b><span class="rsub">미라 3권 · 영어 공부 에디션 · 52쪽 · 16,800원</span></div>
+          <a class="rgo" href="https://bookk.co.kr/bookStore/6b2940a9fa64706af732963c" target="_blank" rel="noopener">부크크 <span class="arw">↗</span></a>
+        </li>
+      </ul>
+
+      <h3 class="sub">전자책 · 크몽 <small>E-BOOKS</small></h3>
+      <ul class="rows">
+        <li>
+          <div class="rtxt"><b>월세 55만으로 21평 독채 숙소 창업 가이드</b><span class="rsub">PDF 전자책 · 35쪽 · 19,000원</span></div>
+          <a class="rgo" href="https://kmong.com/gig/901778" target="_blank" rel="noopener">크몽 <span class="arw">↗</span></a>
+        </li>
+        <li>
+          <div class="rtxt"><b>월세 32만으로 30평 무인 파티룸 창업 가이드</b><span class="rsub">PDF 전자책 · 27쪽 · 19,000원</span></div>
+          <a class="rgo" href="https://kmong.com/gig/901842" target="_blank" rel="noopener">크몽 <span class="arw">↗</span></a>
+        </li>
+        <li>
+          <div class="rtxt"><b>일본 역구매대행 바이마(BUYMA) 실전 가이드</b><span class="rsub">PDF 전자책 · 50쪽 · 19,000원</span></div>
+          <a class="rgo" href="https://kmong.com/gig/917474" target="_blank" rel="noopener">크몽 <span class="arw">↗</span></a>
+        </li>
+        <li>
+          <div class="rtxt"><b>왕초보도 시작하는 공유숙박 N잡 실전 가이드</b><span class="rsub">PDF 전자책 · 53쪽 · 29,000원</span></div>
+          <a class="rgo" href="https://kmong.com/gig/917422" target="_blank" rel="noopener">크몽 <span class="arw">↗</span></a>
+        </li>
+        <li>
+          <div class="rtxt"><b>스마트플레이스 셀프 세팅 / 예약 리뷰 실전 가이드</b><span class="rsub">PDF 전자책 · 37쪽 · 19,000원</span></div>
+          <a class="rgo" href="https://kmong.com/gig/943205" target="_blank" rel="noopener">크몽 <span class="arw">↗</span></a>
+        </li>
+        <li>
+          <div class="rtxt"><b>해외 원격 AI/한국어 튜터 달러 부업 실전 가이드</b><span class="rsub">PDF 전자책 · 33쪽 · 15,000원</span></div>
+          <a class="rgo" href="https://kmong.com/gig/945689" target="_blank" rel="noopener">크몽 <span class="arw">↗</span></a>
+        </li>
+        <li>
+          <div class="rtxt"><b>소자본 매장 양도/권리금 협상 실전 가이드</b><span class="rsub">PDF 전자책 · 34쪽 · 19,000원</span></div>
+          <a class="rgo" href="https://kmong.com/gig/945760" target="_blank" rel="noopener">크몽 <span class="arw">↗</span></a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ④ 서비스 & 프로젝트 -->
+    <section class="section" aria-labelledby="svc-title">
+      <div class="sec-head">
+        <span class="sec-num">03</span>
+        <h2 id="svc-title">서비스 &amp; 프로젝트</h2>
+        <span class="sec-en">PROJECTS</span>
+      </div>
+      <ul class="svc">
+        <li><a href="https://kmong.com/gig/930861" target="_blank" rel="noopener">
+          <div class="stxt"><b>스마트플레이스 · 예약 · 리뷰 정비 대행</b><small>크몽 · 39,000원부터</small></div>
+          <span class="sgo">↗</span>
+        </a></li>
+        <li><a href="https://webridge-global.netlify.app" target="_blank" rel="noopener">
+          <div class="stxt"><b>WeBridge</b><small>국제커플을 위한 해외 현지 선물 배송 · AI 감정 번역 앱</small></div>
+          <span class="sgo">↗</span>
+        </a></li>
+        <li><a href="https://gongganfit.netlify.app" target="_blank" rel="noopener">
+          <div class="stxt"><b>공간핏</b><small>소형 상가 · 파티룸 · 무인매장 인테리어 무료 비교견적</small></div>
+          <span class="sgo">↗</span>
+        </a></li>
+        <li><a href="https://maryyou0223-coder.github.io/daesin-decision/" target="_blank" rel="noopener">
+          <div class="stxt"><b>대신결정해드립니다</b><small>A 할까 B 할까, 오늘의 답을 하나만</small></div>
+          <span class="sgo">↗</span>
+        </a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>© 2026 유수인 Suin Yu</footer>
+</div>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="속지 크게 보기">
+  <div class="lb-count" id="lbCount"></div>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="닫기">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="이전 이미지">‹</button>
+  <figure>
+    <img id="lbImg" src="assets/peek1.jpg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="다음 이미지">›</button>
+</div>
+
+<script>
+(function(){
+  var items = Array.prototype.slice.call(document.querySelectorAll('#gallery .peek'));
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lbImg');
+  var lbCap = document.getElementById('lbCap');
+  var lbCount = document.getElementById('lbCount');
+  var idx = 0;
+
+  function show(i){
+    idx = (i + items.length) % items.length;
+    var btn = items[idx];
+    var img = btn.querySelector('img');
+    lbImg.src = img.getAttribute('src');
+    lbImg.alt = img.getAttribute('alt');
+    lbCap.textContent = btn.getAttribute('data-cap') || img.getAttribute('alt');
+    lbCount.textContent = (idx + 1) + ' / ' + items.length;
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function close(){
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  items.forEach(function(btn, i){
+    btn.addEventListener('click', function(){ show(i); });
+  });
+  document.getElementById('lbClose').addEventListener('click', close);
+  document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); show(idx - 1); });
+  document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); show(idx + 1); });
+  lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape') close();
+    if(e.key === 'ArrowLeft') show(idx - 1);
+    if(e.key === 'ArrowRight') show(idx + 1);
+  });
+})();
+</script>
+</body>
+</html>
